@@ -526,6 +526,11 @@ of the 13 specified metrics (see §9.3).
 over the same discrete candidate grid*. That is why a faithful comparison needs
 no simulator and no training loop — only identical data, thresholds and grid.
 
+Implementation-level divergences from the QACM paper (utility space, range
+combination, solver, predictor, weights) are itemised in
+[`QACM-DIVERGENCES.md`](QACM-DIVERGENCES.md). This section is about whether the
+paper's published operating points reproduce, not about how the code differs.
+
 Run at the default resolution (128) on the provisional projections:
 
 | Scenario | Method | Published `p*` | Ours | Within ±5? |
